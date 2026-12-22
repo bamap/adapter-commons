@@ -50,11 +50,11 @@
         <exception.version>1.1.1</exception.version>
 
         <!--   Test versions   -->
-        <spring-boot.version>4.2.0</spring-boot.version>
+        <spring-boot.version>4.2.1</spring-boot.version>
 
         <!-- plugins -->
         <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
-        <dokka-maven-plugin.version>2.3.0</dokka-maven-plugin.version>
+        <dokka-maven-plugin.version>2.3.1</dokka-maven-plugin.version>
         <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
         <central-publishing-maven-plugin.version>0.12.0</central-publishing-maven-plugin.version>
     </properties>
