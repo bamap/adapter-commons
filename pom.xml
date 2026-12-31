@@ -5,7 +5,7 @@
 
     <groupId>ir.bamap.blu.adapter</groupId>
     <artifactId>commons</artifactId>
-    <version>4.4.1</version>
+    <version>4.4.2</version>
 
     <name>commons</name>
     <description>Blu Commons for Blu Adapters</description>
@@ -47,7 +47,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
-        <exception.version>1.1.1</exception.version>
+        <exception.version>1.2.0</exception.version>
 
         <!--   Test versions   -->
         <spring-boot.version>4.2.1</spring-boot.version>

@@ -68,7 +68,7 @@ open class AdapterErrorHandler(
                 ?.let { return it }
         }
 
-        return ExternalServiceException(serviceName, response.statusCode.value(), jsonBody)
+        return ExternalServiceException(response.statusCode.value(), serviceName, jsonBody)
     }
 
     protected open fun logError(response: JsonResponseModel) {
